@@ -4,6 +4,7 @@ Setup commands (as far as I know):
 ```
 sudo apt-get install ffmpeg
 sudo apt-get install vlc
+sudo apt-get install screen
 ```
 
 Command to stream: 
