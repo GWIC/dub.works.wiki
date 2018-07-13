@@ -1,3 +1,5 @@
+Possibly necessary steps: https://wiki.matthiasbock.net/index.php/Logitech_C920,_streaming_H.264
+
 Setup commands (as far as I know):
 ```
 sudo apt-get install ffmpeg
