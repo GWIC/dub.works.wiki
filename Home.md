@@ -9,3 +9,5 @@ This is all useful info for how we set things up.
 - HTML/CSS/JavaScript
 - Pug
 - Nginx w/ RTMP extension
+- AWS
+- Git
