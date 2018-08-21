@@ -1,0 +1,1 @@
+Copyright (c) 2018 GW Innovation Center. Maintained by [Nam Tran](https://github.com/omn0mn0m)
