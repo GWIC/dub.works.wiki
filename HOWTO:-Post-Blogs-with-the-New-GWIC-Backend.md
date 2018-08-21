@@ -1,5 +1,3 @@
-# How to Post blogs with the New GW Innovation Center Backend
-
 Ensure that you have admin access. As of 8/21/2018, the people with admin access are:
 
 - Becky Shanley
