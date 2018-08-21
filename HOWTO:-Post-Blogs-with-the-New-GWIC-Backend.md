@@ -19,7 +19,7 @@ Blogs are saved under Posts. Currently, the only blog posts we have on the websi
 If creating a new tag:
 1. Click on “post categories”
 2. Click the green button “create new post category”
-3. Enter the name of the tag your blog post will be under, and save changes (bottom left). Now you should be able to 4. Select this post category as an option when you create your blog post later.
+3. Enter the name of the tag your blog post will be under, and save changes (bottom left). Now you should be able to select this post category as an option when you create your blog post later.
 
 Now, create your blog post. Back on the main admin dashboard, click on “posts”. On the top right, click the green button that says “create post”. You’ll only be prompted to enter a title at first. The title should be the title of the blog post. Enter the title and then click create.
 
