@@ -28,3 +28,10 @@ After you create the post, you’ll be brought to a new page that looks like thi
 ![New Post Page](https://lh6.googleusercontent.com/9ON10Hbvl1RNT7cXEbFfmtzdJBKGk0io_CUKoyN-QlRz_4FzXRBY9Qn7IQbVsnht0ehXBPEXKpFONrhCga3VEv8ESfOkkuj2AmtN0zb_vHhpnQbNdB_yCHU_NgDlVpk-Kb4Y1d51)
 
 This is where you’ll enter content for the blog post.
+
+## Adding Images
+If you are trying to add a banner image, that can be easily done with the "Image" field in the new post window. Otherwise you will need to edit some HTML.
+
+1. Click the </> source editor button
+2. Find the paragraph where the image goes
+3. Add the following code: `<img src="image url here"></>`
