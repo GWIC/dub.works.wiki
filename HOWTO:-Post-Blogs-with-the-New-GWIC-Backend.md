@@ -34,6 +34,6 @@ If you are trying to add a banner image, that can be easily done with the "Image
 
 1. Click the </> source editor button
 2. Find the paragraph where the image goes
-3. Add the following code: `<img src="image url here"/>`
+3. Add the following code: `<img src="image url here" width="75%"/>`
 
 To get a URL for an image, upload the image to Amazon S3. To do this, you need to log onto the GWIC AWS account and navigate to https://console.aws.amazon.com/s3/buckets/gwic-images/?region=us-east-1&tab=overview
