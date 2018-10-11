@@ -7,7 +7,7 @@ Ensure that you have admin access. As of 8/21/2018, the people with admin access
 - Ryan Steed
 - Sarah Shavin
 
-If you’d like to have an admin account, contact Nam Tran at nam_tran@gwu.edu to be granted admin access or to find out your sign in info.
+If you’d like to have an admin account, contact any of these people to be granted admin access or to find out your sign in info.
 
 Go to http://dub.works/keystone to sign into your account. 
 Once signed in, you should see an admin dashboard that looks like the picture below.
@@ -27,7 +27,7 @@ After you create the post, you’ll be brought to a new page that looks like thi
 
 ![New Post Page](https://lh6.googleusercontent.com/9ON10Hbvl1RNT7cXEbFfmtzdJBKGk0io_CUKoyN-QlRz_4FzXRBY9Qn7IQbVsnht0ehXBPEXKpFONrhCga3VEv8ESfOkkuj2AmtN0zb_vHhpnQbNdB_yCHU_NgDlVpk-Kb4Y1d51)
 
-This is where you’ll enter content for the blog post.
+This is where you’ll enter content for the blog post. **If you are copying a blog post from Microsoft Word**, make sure to select all and click "Clear Formatting".
 
 ## Adding Images
 If you are trying to add a banner image, that can be easily done with the "Image" field in the new post window. Otherwise you will need to edit some HTML.
@@ -35,3 +35,5 @@ If you are trying to add a banner image, that can be easily done with the "Image
 1. Click the </> source editor button
 2. Find the paragraph where the image goes
 3. Add the following code: `<img src="image url here"></>`
+
+To get a URL for an image, upload the image to Amazon S3. To do this, you need to log onto the GWIC AWS account and navigate to https://console.aws.amazon.com/s3/buckets/gwic-images/?region=us-east-1&tab=overview
